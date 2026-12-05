@@ -89,3 +89,7 @@
 
 .programs-hero h1{font-size:clamp(2.5rem,6vw,4rem);font-weight:700;letter-spacing:-.035em}
 .online-program h2{font-size:clamp(2rem,4vw,2.75rem);font-weight:600;letter-spacing:-.025em}
+
+.programs-page .programs-hero h1{font-size:clamp(2.65rem,6.4vw,4.35rem)}
+.programs-page .hero-lede,.programs-page .page-hero p:not(.eyebrow),.programs-page .online-program .lead{font-size:clamp(1.15rem,1.75vw,1.35rem)}
+.programs-page .program-card p:not(.card-label){font-size:1.075rem}
