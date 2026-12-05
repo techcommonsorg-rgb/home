@@ -223,3 +223,50 @@
   }
 
 })();
+
+(() => {
+  const registrationKey = 'techcommons-registration-term-1-2027-seen';
+  try {
+    if (localStorage.getItem(registrationKey)) return;
+  } catch {
+    // The registration link still works when storage is unavailable.
+  }
+
+  const dialog = document.createElement('dialog');
+  if (typeof dialog.showModal !== 'function') return;
+
+  const headline = "Register for free online classes";
+  dialog.className = 'registration-dialog';
+  dialog.setAttribute('aria-labelledby', 'registration-title');
+  dialog.setAttribute('aria-describedby', 'registration-description');
+  dialog.innerHTML = `
+    <div class="registration-dismiss"><button type="button">Close</button></div>
+    <p class="eyebrow dark">Term 1, 2027</p>
+    <h2 id="registration-title" tabindex="-1" autofocus><span class="sr-only">${headline}</span><span class="registration-reveal" aria-hidden="true" data-text="${headline}"><span>${headline}</span></span></h2>
+    <p id="registration-description">Basic Informatics is for students in Years 4–6 who already know some Python. Classes run online via Zoom.</p>
+    <a class="button button-primary" href="https://forms.gle/KScMrhxayEZrPL8t7">Register for Term 1 <span aria-hidden="true">↗</span></a>
+  `;
+  dialog.querySelector("button").addEventListener("click", () => dialog.close());
+  document.body.append(dialog);
+  dialog.showModal();
+
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const visibleHeadline = dialog.querySelector('.registration-reveal > span');
+    const start = performance.now();
+    const typeHeadline = (now) => {
+      if (!dialog.open) return;
+
+      const length = Math.min(headline.length, Math.floor((now - start) / 32));
+      visibleHeadline.textContent = headline.slice(0, length);
+      if (length < headline.length) requestAnimationFrame(typeHeadline);
+    };
+    visibleHeadline.textContent = '';
+    requestAnimationFrame(typeHeadline);
+  }
+
+  try {
+    localStorage.setItem(registrationKey, 'true');
+  } catch {
+    // Visitors can dismiss the dialog without browser storage.
+  }
+})();

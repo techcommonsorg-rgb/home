@@ -13,8 +13,8 @@
   <meta property="og:url" content="https://techcommonsorg-rgb.github.io/techcommons-website/">
   <meta property="og:image" content="assets/og.png">
   <link rel="icon" href="assets/icon.png?v=2">
-  <link rel="stylesheet" href="assets/site.css?v=18">
-  <script defer src="assets/site.js?v=8"></script>
+  <link rel="stylesheet" href="assets/site.css?v=21">
+  <script defer src="assets/site.js?v=10"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -23,41 +23,50 @@
       <a class="brand" href="./" aria-label="TechCommons home"><img src="assets/techcommons-logo-transparent.png" alt="TechCommons" width="1600" height="340"></a>
       <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-menu" data-menu-button><span></span><span></span><span></span><span class="sr-only">Open menu</span></button>
       <nav id="site-menu" class="site-nav" aria-label="Primary" data-menu>
-        <a href="programs/">Programs</a>
-        <a href="https://techcommons.au/hackathon/">Hackathon</a>
+        <a href="./" aria-current="page">Programs</a>
+        <a href="about/">About us</a>
+        <a href="https://techcommons.au/hackathon/">Hackathons</a>
         <a href="magazine/">Magazine</a>
-        <a href="about/">About</a>
         <a href="get-involved/">Get involved</a>
-        <a class="nav-action" href="mailto:techcommons.org@gmail.com">Contact</a>
+        <a class="nav-action" href="contact/">Contact</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero">
+    <section class="hero programs-hero">
       <div class="hero-grid" aria-hidden="true"></div>
       <div class="hero-orb hero-orb-one" aria-hidden="true"></div>
       <div class="hero-orb hero-orb-two" aria-hidden="true"></div>
       <div class="shell hero-layout">
         <div class="hero-copy">
-          <p class="eyebrow">Youth technology education · Sydney</p>
-          <h1>
-            <span class="sr-only">Technology skills for real projects.</span>
-            <span aria-hidden="true"><span class="hero-title-line">Technology skills</span><span class="hero-title-line">for <em><span data-hero-phrase>real projects.</span></em></span></span>
-          </h1>
-          <p class="hero-lede">TechCommons is a youth-led community technology education initiative providing practical coding programs for young people.</p>
+          <h1>TechCommons Programs</h1>
+          <p class="hero-lede">TechCommons is a youth-led nonprofit offering practical coding education through free community classes and programs for schools and community organisations.</p>
           <div class="button-row">
-            <a class="button button-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSemE0RKbb41D1K7vehP5StIRHwn9SVIdsFlEwag6-8XJRSIFQ/viewform?usp=header">Volunteer for our magazine <span aria-hidden="true">↗</span></a>
-            <a class="button button-ghost" href="https://discord.gg/KsYRRZAfm">Join our Discord <span aria-hidden="true">↗</span></a>
+            <a class="button button-primary" href="#online-program">Explore the online program <span aria-hidden="true">↓</span></a>
           </div>
         </div>
-        <aside class="hero-panel" aria-label="TechCommons at a glance">
-          <div class="prompt-line"><span>&gt;_</span> learning by building</div>
+
+      </div>
+    </section>
+
+    <section class="section online-program" id="online-program">
+      <div class="shell split">
+        <div>
+          <p class="eyebrow">Free community classes · Term 1, 2027</p>
+          <h2><span class="hero-title-line">Basic Informatics</span><span class="hero-title-line">for Years 4–6</span></h2>
+          <p class="lead">Already know basic Python? Build on it with free online classes in algorithms, data structures and problem-solving, taught by TechCommons student volunteers.</p>
+          <div class="button-row">
+            <a class="button button-primary" href="https://forms.gle/KScMrhxayEZrPL8t7">Register for free classes <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="Basic Informatics class details">
+          <div class="prompt-line"><span>&gt;_</span> Class details</div>
           <dl class="hero-facts">
-            <div><dt>Current class</dt><dd>Beginner Python</dd></div>
-            <div><dt>Pathways</dt><dd>School Years 5–12</dd></div>
-            <div><dt>Hackathon</dt><dd>118 participants</dd></div>
-            <div><dt>Approach</dt><dd>Youth-led instruction</dd></div>
+            <div><dt>Cost</dt><dd>Completely free</dd></div>
+            <div><dt>Who can join</dt><dd>Years 4–6 with basic Python</dd></div>
+            <div><dt>When</dt><dd>Weekday evenings · 1 hour</dd></div>
+            <div><dt>Where</dt><dd>Online via Zoom</dd></div>
           </dl>
         </aside>
       </div>
@@ -127,7 +136,7 @@ screen.onkey(move_right, <span class="code-blue">"Right"</span>)</code></pre>
           <div class="button-row"><a class="button button-light" href="hackathon/v1/">Explore V1</a><a class="button button-ghost" href="hackathon/v2/">Meet the V2 winners <span aria-hidden="true">→</span></a></div>
         </div>
         <dl class="stat-grid">
-          <div><dt>118</dt><dd>participants</dd></div>
+          <div><dt>262</dt><dd>V2 participants</dd></div>
           <div><dt>70</dt><dd>projects</dd></div>
           <div><dt>Years 5–12</dt><dd>organisation-wide focus</dd></div>
           <div><dt>11 days</dt><dd>online event window</dd></div>
