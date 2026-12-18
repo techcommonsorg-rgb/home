@@ -1,0 +1,119 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 2952 >>
+stream
+0.14 0.34 0.90 rg BT /F2 11 Tf 1 0 0 1 44 802 Tm (TECHCOMMONS) Tj ET
+0.14 0.34 0.90 rg BT /F2 10 Tf 1 0 0 1 390 802 Tm (PYTHON WORKSHEET) Tj ET
+0.14 0.34 0.90 RG 2 w 44 789 m 551 789 l S
+0.043 0.075 0.169 rg BT /F2 29 Tf 1 0 0 1 44 747 Tm (Python basics) Tj ET
+0.28 0.34 0.45 rg BT /F1 12 Tf 1 0 0 1 44 723 Tm (Variables, input and arithmetic) Tj ET
+0.043 0.075 0.169 rg BT /F1 11 Tf 1 0 0 1 44 696 Tm (Name: ____________________   Date: _______________) Tj ET
+0.043 0.075 0.169 rg BT /F2 14 Tf 1 0 0 1 44 664 Tm (1. Predict the output) Tj ET
+0.043 0.075 0.169 rg BT /F1 11 Tf 1 0 0 1 44 644 Tm (What does the following program display?) Tj ET
+0.94 0.95 0.98 rg 44 561 507 72 re f
+0.14 0.34 0.90 rg 44 561 3 72 re f
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 618 Tm (a = 7) Tj ET
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 604 Tm (b = 3) Tj ET
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 590 Tm (print\(a + b\)) Tj ET
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 576 Tm (print\(a % b\)) Tj ET
+0.70 0.74 0.81 RG 0.6 w 44 547 m 551 547 l S
+0.70 0.74 0.81 RG 0.6 w 44 527 m 551 527 l S
+0.043 0.075 0.169 rg BT /F2 14 Tf 1 0 0 1 44 506 Tm (2. Make an introduction) Tj ET
+0.043 0.075 0.169 rg BT /F1 11 Tf 1 0 0 1 44 486 Tm (Ask for a name and print Hello, followed by that name.) Tj ET
+0.94 0.95 0.98 rg 44 431 507 44 re f
+0.14 0.34 0.90 rg 44 431 3 44 re f
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 460 Tm (name = input\("Your name: "\)) Tj ET
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 446 Tm (# Add your print statement) Tj ET
+0.70 0.74 0.81 RG 0.6 w 44 417 m 551 417 l S
+0.70 0.74 0.81 RG 0.6 w 44 397 m 551 397 l S
+0.043 0.075 0.169 rg BT /F2 14 Tf 1 0 0 1 44 376 Tm (3. Convert minutes) Tj ET
+0.043 0.075 0.169 rg BT /F1 11 Tf 1 0 0 1 44 356 Tm (Ask for a whole number of minutes. Print the number of seconds.) Tj ET
+0.94 0.95 0.98 rg 44 301 507 44 re f
+0.14 0.34 0.90 rg 44 301 3 44 re f
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 330 Tm (minutes = int\(input\(\)\)) Tj ET
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 316 Tm (# Your code here) Tj ET
+0.70 0.74 0.81 RG 0.6 w 44 287 m 551 287 l S
+0.70 0.74 0.81 RG 0.6 w 44 267 m 551 267 l S
+0.043 0.075 0.169 rg BT /F2 14 Tf 1 0 0 1 44 246 Tm (4. Share equally) Tj ET
+0.043 0.075 0.169 rg BT /F1 11 Tf 1 0 0 1 44 226 Tm (Given 17 sweets and 5 people, print how many sweets each person receives, then how many) Tj ET
+0.043 0.075 0.169 rg BT /F1 11 Tf 1 0 0 1 44 212 Tm (remain.) Tj ET
+0.94 0.95 0.98 rg 44 157 507 44 re f
+0.14 0.34 0.90 rg 44 157 3 44 re f
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 186 Tm (sweets = 17) Tj ET
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 172 Tm (people = 5) Tj ET
+0.70 0.74 0.81 RG 0.6 w 44 143 m 551 143 l S
+0.70 0.74 0.81 RG 0.6 w 44 123 m 551 123 l S
+0.70 0.74 0.81 RG 0.6 w 44 32 m 551 32 l S
+0.28 0.34 0.45 rg BT /F1 9 Tf 1 0 0 1 44 18 Tm (Free learning resources | techcommons.au) Tj ET
+0.043 0.075 0.169 rg BT /F1 9 Tf 1 0 0 1 539 18 Tm (1) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 1673 >>
+stream
+0.14 0.34 0.90 rg BT /F2 11 Tf 1 0 0 1 44 802 Tm (TECHCOMMONS) Tj ET
+0.14 0.34 0.90 rg BT /F2 10 Tf 1 0 0 1 390 802 Tm (ANSWER KEY) Tj ET
+0.14 0.34 0.90 RG 2 w 44 789 m 551 789 l S
+0.043 0.075 0.169 rg BT /F2 29 Tf 1 0 0 1 44 747 Tm (Python basics) Tj ET
+0.28 0.34 0.45 rg BT /F1 12 Tf 1 0 0 1 44 723 Tm (Variables, input and arithmetic) Tj ET
+0.043 0.075 0.169 rg BT /F1 11 Tf 1 0 0 1 44 696 Tm (Compare your attempts with these possible answers.) Tj ET
+0.043 0.075 0.169 rg BT /F2 14 Tf 1 0 0 1 44 664 Tm (1. Predict the output) Tj ET
+0.94 0.95 0.98 rg 44 620 507 30 re f
+0.14 0.34 0.90 rg 44 620 3 30 re f
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 635 Tm (10, then 1.) Tj ET
+0.043 0.075 0.169 rg BT /F2 14 Tf 1 0 0 1 44 588 Tm (2. Make an introduction) Tj ET
+0.94 0.95 0.98 rg 44 544 507 30 re f
+0.14 0.34 0.90 rg 44 544 3 30 re f
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 559 Tm (print\("Hello,", name\)) Tj ET
+0.043 0.075 0.169 rg BT /F2 14 Tf 1 0 0 1 44 512 Tm (3. Convert minutes) Tj ET
+0.94 0.95 0.98 rg 44 468 507 30 re f
+0.14 0.34 0.90 rg 44 468 3 30 re f
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 483 Tm (print\(minutes * 60\)) Tj ET
+0.043 0.075 0.169 rg BT /F2 14 Tf 1 0 0 1 44 436 Tm (4. Share equally) Tj ET
+0.94 0.95 0.98 rg 44 378 507 44 re f
+0.14 0.34 0.90 rg 44 378 3 44 re f
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 407 Tm (print\(sweets // people\)) Tj ET
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 393 Tm (print\(sweets % people\)) Tj ET
+0.70 0.74 0.81 RG 0.6 w 44 32 m 551 32 l S
+0.28 0.34 0.45 rg BT /F1 9 Tf 1 0 0 1 44 18 Tm (Free learning resources | techcommons.au) Tj ET
+0.043 0.075 0.169 rg BT /F1 9 Tf 1 0 0 1 539 18 Tm (2) Tj ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000334 00000 n 
+0000000480 00000 n 
+0000003484 00000 n 
+0000003630 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+5355
+%%EOF

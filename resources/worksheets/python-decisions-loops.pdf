@@ -1,0 +1,119 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 2679 >>
+stream
+0.14 0.34 0.90 rg BT /F2 11 Tf 1 0 0 1 44 802 Tm (TECHCOMMONS) Tj ET
+0.14 0.34 0.90 rg BT /F2 10 Tf 1 0 0 1 390 802 Tm (PYTHON WORKSHEET) Tj ET
+0.14 0.34 0.90 RG 2 w 44 789 m 551 789 l S
+0.043 0.075 0.169 rg BT /F2 29 Tf 1 0 0 1 44 747 Tm (Decisions and loops) Tj ET
+0.28 0.34 0.45 rg BT /F1 12 Tf 1 0 0 1 44 723 Tm (Conditionals, repetition and counting) Tj ET
+0.043 0.075 0.169 rg BT /F1 11 Tf 1 0 0 1 44 696 Tm (Name: ____________________   Date: _______________) Tj ET
+0.043 0.075 0.169 rg BT /F2 14 Tf 1 0 0 1 44 664 Tm (1. Odd or even) Tj ET
+0.043 0.075 0.169 rg BT /F1 11 Tf 1 0 0 1 44 644 Tm (Read an integer and print Even if it is divisible by 2; otherwise print Odd.) Tj ET
+0.94 0.95 0.98 rg 44 603 507 30 re f
+0.14 0.34 0.90 rg 44 603 3 30 re f
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 618 Tm (n = int\(input\(\)\)) Tj ET
+0.70 0.74 0.81 RG 0.6 w 44 589 m 551 589 l S
+0.70 0.74 0.81 RG 0.6 w 44 569 m 551 569 l S
+0.043 0.075 0.169 rg BT /F2 14 Tf 1 0 0 1 44 548 Tm (2. Trace a loop) Tj ET
+0.043 0.075 0.169 rg BT /F1 11 Tf 1 0 0 1 44 528 Tm (Write down the numbers printed by this loop.) Tj ET
+0.94 0.95 0.98 rg 44 473 507 44 re f
+0.14 0.34 0.90 rg 44 473 3 44 re f
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 502 Tm (for i in range\(1, 6, 2\):) Tj ET
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 488 Tm (    print\(i\)) Tj ET
+0.70 0.74 0.81 RG 0.6 w 44 459 m 551 459 l S
+0.70 0.74 0.81 RG 0.6 w 44 439 m 551 439 l S
+0.043 0.075 0.169 rg BT /F2 14 Tf 1 0 0 1 44 418 Tm (3. Running total) Tj ET
+0.043 0.075 0.169 rg BT /F1 11 Tf 1 0 0 1 44 398 Tm (Use a loop to add all integers from 1 to 10, then print the total.) Tj ET
+0.94 0.95 0.98 rg 44 343 507 44 re f
+0.14 0.34 0.90 rg 44 343 3 44 re f
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 372 Tm (total = 0) Tj ET
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 358 Tm (# Your loop here) Tj ET
+0.70 0.74 0.81 RG 0.6 w 44 329 m 551 329 l S
+0.70 0.74 0.81 RG 0.6 w 44 309 m 551 309 l S
+0.043 0.075 0.169 rg BT /F2 14 Tf 1 0 0 1 44 288 Tm (4. Build a pattern) Tj ET
+0.043 0.075 0.169 rg BT /F1 11 Tf 1 0 0 1 44 268 Tm (Print 4 rows of stars, starting with one star and ending with four.) Tj ET
+0.94 0.95 0.98 rg 44 213 507 44 re f
+0.14 0.34 0.90 rg 44 213 3 44 re f
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 242 Tm (for i in range\(1, 5\):) Tj ET
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 228 Tm (    # Your code here) Tj ET
+0.70 0.74 0.81 RG 0.6 w 44 199 m 551 199 l S
+0.70 0.74 0.81 RG 0.6 w 44 179 m 551 179 l S
+0.70 0.74 0.81 RG 0.6 w 44 32 m 551 32 l S
+0.28 0.34 0.45 rg BT /F1 9 Tf 1 0 0 1 44 18 Tm (Free learning resources | techcommons.au) Tj ET
+0.043 0.075 0.169 rg BT /F1 9 Tf 1 0 0 1 539 18 Tm (1) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 1951 >>
+stream
+0.14 0.34 0.90 rg BT /F2 11 Tf 1 0 0 1 44 802 Tm (TECHCOMMONS) Tj ET
+0.14 0.34 0.90 rg BT /F2 10 Tf 1 0 0 1 390 802 Tm (ANSWER KEY) Tj ET
+0.14 0.34 0.90 RG 2 w 44 789 m 551 789 l S
+0.043 0.075 0.169 rg BT /F2 29 Tf 1 0 0 1 44 747 Tm (Decisions and loops) Tj ET
+0.28 0.34 0.45 rg BT /F1 12 Tf 1 0 0 1 44 723 Tm (Conditionals, repetition and counting) Tj ET
+0.043 0.075 0.169 rg BT /F1 11 Tf 1 0 0 1 44 696 Tm (Compare your attempts with these possible answers.) Tj ET
+0.043 0.075 0.169 rg BT /F2 14 Tf 1 0 0 1 44 664 Tm (1. Odd or even) Tj ET
+0.94 0.95 0.98 rg 44 578 507 72 re f
+0.14 0.34 0.90 rg 44 578 3 72 re f
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 635 Tm (if n % 2 == 0:) Tj ET
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 621 Tm (    print\("Even"\)) Tj ET
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 607 Tm (else:) Tj ET
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 593 Tm (    print\("Odd"\)) Tj ET
+0.043 0.075 0.169 rg BT /F2 14 Tf 1 0 0 1 44 546 Tm (2. Trace a loop) Tj ET
+0.94 0.95 0.98 rg 44 502 507 30 re f
+0.14 0.34 0.90 rg 44 502 3 30 re f
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 517 Tm (1, 3, 5) Tj ET
+0.043 0.075 0.169 rg BT /F2 14 Tf 1 0 0 1 44 470 Tm (3. Running total) Tj ET
+0.94 0.95 0.98 rg 44 398 507 58 re f
+0.14 0.34 0.90 rg 44 398 3 58 re f
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 441 Tm (for i in range\(1, 11\):) Tj ET
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 427 Tm (    total += i) Tj ET
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 413 Tm (print\(total\)  # 55) Tj ET
+0.043 0.075 0.169 rg BT /F2 14 Tf 1 0 0 1 44 366 Tm (4. Build a pattern) Tj ET
+0.94 0.95 0.98 rg 44 322 507 30 re f
+0.14 0.34 0.90 rg 44 322 3 30 re f
+0.043 0.075 0.169 rg BT /F3 10 Tf 1 0 0 1 55 337 Tm (    print\("*" * i\)) Tj ET
+0.70 0.74 0.81 RG 0.6 w 44 32 m 551 32 l S
+0.28 0.34 0.45 rg BT /F1 9 Tf 1 0 0 1 44 18 Tm (Free learning resources | techcommons.au) Tj ET
+0.043 0.075 0.169 rg BT /F1 9 Tf 1 0 0 1 539 18 Tm (2) Tj ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000334 00000 n 
+0000000480 00000 n 
+0000003211 00000 n 
+0000003357 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+5360
+%%EOF
