@@ -95,10 +95,9 @@
 .programs-page .hero-lede,.programs-page .page-hero p:not(.eyebrow),.programs-page .online-program .lead{font-size:clamp(1.15rem,1.75vw,1.35rem)}
 .programs-page .program-card p:not(.card-label){font-size:1.075rem}
 
-.partnerships{padding:clamp(2.5rem,5vw,4rem) 0;scroll-margin-top:74px}
-.partnerships h2{font-size:clamp(2rem,4vw,2.75rem)}
+.partnerships{padding:clamp(2.5rem,5vw,4rem) 0}
 .partnership-card{max-width:760px;padding:clamp(1.25rem,3vw,2rem);border:1px solid var(--line);border-radius:var(--radius);background:#fff}
-.partnership-card h3{font-size:1.5rem;margin:0 0 .5rem}
+.partnership-card h2{font-size:clamp(1.75rem,3vw,2.25rem);margin:0 0 .75rem}
 .partnership-card p{color:var(--slate);font-size:1.1rem;margin:0}
 .partnership-gallery{margin:1.25rem 0 0}
 .partnership-gallery figcaption{margin-top:.5rem;color:var(--slate);font-size:.9rem}
