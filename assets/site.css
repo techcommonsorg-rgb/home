@@ -156,7 +156,8 @@
 .magazine-contents h3{margin:0;font-size:1.25rem}
 .magazine-contents ol{margin:.5rem 0 0;padding:0;list-style:none}
 .magazine-contents li+li{border-top:1px solid var(--line)}
-.magazine-contents a{display:block;padding:.7rem 0;color:var(--blue-deep);font-weight:700;line-height:1.35;text-underline-offset:3px}
+.magazine-contents a,.magazine-contents-entry{display:block;padding:.7rem 0;font-weight:700;line-height:1.35}
+.magazine-contents a{color:var(--blue-deep);text-underline-offset:3px}
 .magazine-contents span{display:block;margin-top:.25rem;color:var(--slate);font-size:.9rem;font-weight:400}
 .magazine-open-pdf{margin-bottom:.6rem}
 .magazine-preview iframe{display:block;width:100%;height:clamp(34rem,79vh,60rem);border:1px solid var(--line);border-radius:12px;background:var(--soft)}
