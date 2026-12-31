@@ -148,3 +148,17 @@
 @media(max-width:620px){.resource-grid,.lesson-grid,.challenge-list,.experiment-grid{grid-template-columns:1fr}.resources-jump nav{gap:.6rem 1rem;font-size:.9rem}.resources-section{scroll-margin-top:74px}.resource-card{padding:20px}.experiment-card{padding:0}.resources-hero h1{font-size:3rem}}
 
 @media(max-width:1080px){.site-nav{max-height:calc(100dvh - 74px);overflow-y:auto}}
+
+.magazine-reading{padding:clamp(3rem,6vw,5rem) 0;scroll-margin-top:74px}
+.magazine-reading h2{font-size:clamp(2rem,4vw,3rem)}
+.magazine-reader{display:grid;grid-template-columns:minmax(13rem,17rem) minmax(0,1fr);gap:clamp(1.25rem,3vw,2.5rem);align-items:start}
+.magazine-contents{padding:1.15rem 1.25rem;background:var(--soft);border:1px solid var(--line);border-radius:var(--radius)}
+.magazine-contents h3{margin:0;font-size:1.25rem}
+.magazine-contents ol{margin:.5rem 0 0;padding:0;list-style:none}
+.magazine-contents li+li{border-top:1px solid var(--line)}
+.magazine-contents a{display:block;padding:.7rem 0;color:var(--blue-deep);font-weight:700;line-height:1.35;text-underline-offset:3px}
+.magazine-contents span{display:block;margin-top:.25rem;color:var(--slate);font-size:.9rem;font-weight:400}
+.magazine-open-pdf{margin-bottom:.6rem}
+.magazine-preview iframe{display:block;width:100%;height:clamp(34rem,79vh,60rem);border:1px solid var(--line);border-radius:12px;background:var(--soft)}
+.magazine-contribute{margin-top:1.5rem}
+@media(max-width:760px){.magazine-reader{grid-template-columns:1fr}.magazine-preview iframe{height:65vh;min-height:24rem}}

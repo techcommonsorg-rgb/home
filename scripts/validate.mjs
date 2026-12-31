@@ -39,7 +39,7 @@ for (const page of pages) {
       targetPage = normalize(resolve(dirname(page), pathPart));
       if (pathPart.endsWith('/')) targetPage = join(targetPage, 'index.html');
     }
-    if (existsSync(targetPage)) {
+    if (extname(targetPage) === '.html' && existsSync(targetPage)) {
       const targetHtml = readFileSync(targetPage, 'utf8');
       const escaped = fragment.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
       if (!new RegExp(`id=["']${escaped}["']`).test(targetHtml)) errors.push(`${label}: missing anchor target ${value}`);
